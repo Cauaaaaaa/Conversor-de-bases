@@ -1,4 +1,10 @@
 
+/* João Vitor de Sousa Brito    | RA: 2840482621019
+Pedro Henrique Cortez Lopes  | RA: 2840482621010
+Cauã Alberto de Araújo       | RA: 2840482621036
+Kermerson da Silva Cruz Dias | RA: 2840482621009
+João Pedro Moreira da Silva  | RA: 2840482621029 */
+
 #include <iostream>
 #include <string>
 using namespace std;
